@@ -5,8 +5,8 @@
 * `opensubtitles.useragnet` <- alternative to the username(email)/password combo, for developers that asked for api access in OS. the program will prefer username/password over useragent.
 * `ktuvit.username`
 * `ktuvit.password`
-* `watch.directories` <- which directories to watch for changes. on Windows, use double backslash (e.g. C:\\\folder\\\name).
-* `watch.ignorekeywords` <- the watch feature will ignore files that contain these keywords, comma seperated (e.g. theme,practice,prison).
+* `watch.directories` <- which directories to watch for changes. on Windows, comma separated, use double backslash (e.g. C:\\\folder\\\name).
+* `watch.ignorekeywords` <- the watch feature will ignore files that contain these keywords, comma separated (e.g. theme,practice,prison).
 * `log.level` <- choose log level for increased verbosity. default is INFO. if you see any bug, configure this to be DEBUG/FINEST ([more options](https://docs.oracle.com/javase/8/docs/api/java/util/logging/Level.html))
 
 
